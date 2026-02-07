@@ -1,0 +1,8 @@
+.DS_Store
+.claude/
+.clj-kondo/
+.lsp/
+.venv/
+__pycache__/
+*.py[cod]
+outputs/
